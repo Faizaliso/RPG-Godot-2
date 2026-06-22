@@ -1,0 +1,4 @@
+res://scenes/world.tscn
+res://tilesets/world.tres
+res://scenes/player.tscn
+res://script/player.gd
